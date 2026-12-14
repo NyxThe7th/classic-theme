@@ -1,5 +1,6 @@
 {
   "name": "classic",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "Classic: near-black console look with white monospace text and orange accents."
 }
