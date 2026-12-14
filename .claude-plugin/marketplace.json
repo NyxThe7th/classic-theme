@@ -1,0 +1,5 @@
+{
+  "name": "classic-theme",
+  "owner": { "name": "NyxThe7th" },
+  "plugins": [{ "name": "classic", "source": "./", "description": "Classic console theme for the Claude desktop app." }]
+}
